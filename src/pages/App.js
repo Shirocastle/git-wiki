@@ -37,9 +37,7 @@ function App() {
     console.log('Removendo registro', id);
     setRepos(repos.filter(repo => repo.id !== id))
 
-    // utilizar filter.
   }
-  useEffect(() => console.log(repos),[repos])
 
 
   return (
